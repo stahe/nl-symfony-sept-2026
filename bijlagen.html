@@ -1,0 +1,921 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Stapsgewijze inleiding tot het webframework [Symfony]">
+      
+      
+        <meta name="author" content="Serge Tahé">
+      
+      
+        <link rel="canonical" href="https://stahe.github.io/nl-symfony-sept-2026/bijlagen.html">
+      
+      
+        <link rel="prev" href="conclusie.html">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>13. Bijlagen - Stapsgewijze inleiding tot het webframework [Symfony]</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EBZC3JVJNR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    var siteName = "Stapsgewijze inleiding tot het webframework [Symfony]";
+    gtag('config', 'G-EBZC3JVJNR', {
+        'page_title': siteName
+    });
+  </script>
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#13-bijlagen" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="Stapsgewijze inleiding tot het webframework [Symfony]" class="md-header__button md-logo" aria-label="Stapsgewijze inleiding tot het webframework [Symfony]" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Stapsgewijze inleiding tot het webframework [Symfony]
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              13. Bijlagen
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Overschakelen naar donkere modus"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Overschakelen naar donkere modus" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Overschakelen naar lichte modus"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Overschakelen naar lichte modus" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://stahe.github.io/nl-symfony-sept-2026" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="Stapsgewijze inleiding tot het webframework [Symfony]" class="md-nav__button md-logo" aria-label="Stapsgewijze inleiding tot het webframework [Symfony]" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Stapsgewijze inleiding tot het webframework [Symfony]
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://stahe.github.io/nl-symfony-sept-2026" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Welkom
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="inleiding.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Inleiding
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="acties-routing-responses.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Acties, routing, responses
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="het-model-van-een-actie.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Het model van een actie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="de-view-en-zijn-model.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. De view en zijn model
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="internationalisering.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Internationalisering
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="gegevensbereiken.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Gegevensbereiken
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="de-levenscyclus-van-een-verzoek.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. De levenscyclus van een verzoek
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="authenticatie-en-autorisatie.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. Authenticatie en autorisatie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="gelaagde-architectuur-en-gegevenstoegang.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. Gelaagde architectuur en gegevenstoegang
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="tussentijdse-conclusie.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. Tussentijdse conclusie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="casus-de-applicatie-rdvmedecins.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11. Casus: de applicatie RdvMedecins
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="conclusie.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12. Conclusie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13. Bijlagen
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="bijlagen.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13. Bijlagen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#131-php-installeren" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13.1. PHP installeren
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#132-composer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13.2. Composer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#133-visual-studio-code-installeren" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13.3. Visual Studio Code installeren
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#134-mysql-installeren-met-laragon" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13.4. MySQL installeren met Laragon
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#135-curl-installeren" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13.5. curl installeren
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#136-de-tool-symfony" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13.6. De tool symfony
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="13-bijlagen">13. <span style="color: #2e74b5">Bijlagen</span></h1>
+<h2 id="131-php-installeren">13.1. <span style="color: #2e74b5">PHP installeren</span></h2>
+<p>Voor de voorbeelden en de casus is <em>[PHP]</em> <strong>8.4</strong> of hoger vereist (<em>[Symfony]</em> 8 vereist dit), met de extensies <strong><em>[intl]</em></strong> (opmaak van getallen en datums, voorbeeld 16, en ICU-berichten, voorbeeld 22), <strong><em>[pdo_mysql]</em></strong> (toegang tot <em>[MySQL]</em>, voorbeeld 28 en casus), <strong><em>[mbstring],</em></strong> en <strong><em>[openssl]</em></strong>. Ze zijn getest met versie 8.4.</p>
+<p>Onder <em>[Windows]</em> is <em>[Laragon]</em> (<a href="https://laragon.org/"><u><span style="color: #0563c1">laragon.org</span></u></a>) het eenvoudigst; het installeert <em>[PHP]</em>, <em>[Composer]</em>, een <em>[MySQL]</em>-server en het beheerprogramma <em>[HeidiSQL]</em>. Is de meegeleverde versie van <em>[PHP]</em> ouder dan 8.4, download dan een recentere versie van <a href="https://windows.php.net/download/"><u><span style="color: #0563c1">windows.php.net/download</span></u></a> (<em>Thread Safe</em>-versie, archief <strong><em>[.zip]</em></strong>) en pak die uit in de map <strong><em>[bin\php]</em></strong> binnen <em>[Laragon]</em>; via het menu PHP / Version in <em>[Laragon]</em> kunt u die vervolgens selecteren. Via het menu PHP / Extensions activeert u een extensie met één klik (<strong><em>[intl]</em></strong>, <strong><em>[pdo_mysql]</em></strong>). De terminal van <em>[Laragon]</em> (knop Terminal) ondersteunt de commando’s <strong><em>[php]</em></strong>, <strong><em>[composer],</em></strong> en <strong><em>[mysql]</em></strong>.</p>
+<p>Pak zonder <em>[Laragon]</em> het archief van <em>[PHP]</em> uit in een map (<strong><em>[C:\php]</em></strong>), voeg deze map toe aan de omgevingsvariabele <strong><em>[Path]</em></strong>, maak vervolgens het configuratiebestand <strong><em>[php.ini]</em></strong> aan door <strong><em>[php.ini-development]</em></strong> te kopiëren en verwijder de puntkomma die de regels van de vereiste extensies in commentaar zet:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span>
+<span class="normal"><a href="#__codelineno-0-2">2</a></span>
+<span class="normal"><a href="#__codelineno-0-3">3</a></span>
+<span class="normal"><a href="#__codelineno-0-4">4</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="na">extension</span><span class="o">=</span><span class="s">intl</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2"></a><span class="na">extension</span><span class="o">=</span><span class="s">mbstring</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3"></a><span class="na">extension</span><span class="o">=</span><span class="s">openssl</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4"></a><span class="na">extension</span><span class="o">=</span><span class="s">pdo_mysql</span>
+</code></pre></div></td></tr></table></div>
+<p>Onder <em>[macOS]</em> is de pakketbeheerder <em>[Homebrew]</em> geschikt om <em>[PHP]</em> en de standaardextensies ervan te installeren: <strong><em>[brew install php]</em></strong>. Voor <em>[Linux]</em> (<em>[Ubuntu]</em>) is de door de distributie geleverde versie vaak ouder; de repository <strong><em>[ppa:ondrej/php]</em></strong> biedt de nieuwste versies:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
+<span class="normal"><a href="#__codelineno-1-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1"></a>sudo add-apt-repository ppa:ondrej/php
+<a id="__codelineno-1-2" name="__codelineno-1-2"></a>sudo apt install php8.4-cli php8.4-intl php8.4-mbstring php8.4-mysql php8.4-xml php8.4-curl php8.4-zip
+</code></pre></div></td></tr></table></div>
+<p>Controleer de installatie in een nieuwe console:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1">1</a></span>
+<span class="normal"><a href="#__codelineno-2-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1"></a>php -v
+<a id="__codelineno-2-2" name="__codelineno-2-2"></a>php -m
+</code></pre></div></td></tr></table></div>
+<p>Het eerste commando moet een versienummer tonen dat gelijk is aan of hoger is dan 8.4 (bijvoorbeeld <strong><em>[PHP 8.4.12]</em></strong>); het tweede toont de geladen extensies, waaronder <strong><em>[intl]</em></strong> en <strong><em>[pdo_mysql]</em></strong>. Het commando <strong><em>[php --ini]</em></strong> geeft aan welk bestand, <strong><em>[php.ini]</em></strong>, wordt gebruikt.</p>
+<h2 id="132-composer">13.2. <span style="color: #2e74b5">Composer</span></h2>
+<p><em>[Composer]</em> is de bibliotheekbeheerder voor <em>[PHP]</em> (<a href="https://getcomposer.org/"><u><span style="color: #0563c1">getcomposer.org</span></u></a>). Het wordt meegeleverd met <em>[Laragon]</em>; voor <em>[Windows]</em> zonder <em>[Laragon]</em> gebruikt u het installatieprogramma (<strong><em>[Composer-Setup.exe]</em></strong>); voor <em>[macOS]</em> gebruikt u <strong><em>[brew install composer]</em></strong>; voor <em>[Linux]</em> volgt u de instructies op de pagina <a href="https://getcomposer.org/download/"><u><span style="color: #0563c1">getcomposer.org/download</span></u></a>. Controleer de installatie:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-3-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1"></a>composer -V
+</code></pre></div></td></tr></table></div>
+<p>Nuttige commando’s in een projectmap (de map die <strong><em>[composer.json]</em></strong> bevat):</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-4-1">1</a></span>
+<span class="normal"><a href="#__codelineno-4-2">2</a></span>
+<span class="normal"><a href="#__codelineno-4-3">3</a></span>
+<span class="normal"><a href="#__codelineno-4-4">4</a></span>
+<span class="normal"><a href="#__codelineno-4-5">5</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1"></a>composer install              # de bibliotheken van het project installeren (map vendor)
+<a id="__codelineno-4-2" name="__codelineno-4-2"></a>composer show                 # de geïnstalleerde bibliotheken
+<a id="__codelineno-4-3" name="__codelineno-4-3"></a>composer update               # overgaan naar de meest recente versies die composer.json toestaat
+<a id="__codelineno-4-4" name="__codelineno-4-4"></a>composer require name/package # een bibliotheek aan het project toevoegen
+<a id="__codelineno-4-5" name="__codelineno-4-5"></a>composer dump-autoload        # de class loader opnieuw opbouwen (na het toevoegen van een map met klassen)
+</code></pre></div></td></tr></table></div>
+<p><em>[Composer]</em> downloadt de bibliotheken uit de repository <em>[Packagist]</em> (<a href="https://packagist.org/"><u><span style="color: #0563c1">packagist.org</span></u></a>): tijdens de installatie is een internetverbinding nodig. Achter een bedrijfsproxy geeft u de proxy op met de omgevingsvariabelen <strong><em>[HTTP_PROXY]</em></strong> en <strong><em>[HTTPS_PROXY]</em></strong>. De map <strong><em>[vendor]</em></strong> wordt niet van de ene machine naar de andere gekopieerd (ze kan absolute paden bevatten en is groot); ze wordt opnieuw aangemaakt met <strong><em>[composer install]</em></strong>. Daarom zit ze niet in het cursusmateriaal. De map [examples] heeft een eigen map <strong><em>[vendor]</em></strong>, die door alle 28 voorbeelden wordt gedeeld; de casus heeft een eigen map.</p>
+<p>De casus gebruikt het component <em>[Runtime]</em> van <em>[Symfony]</em>, dat ook een <strong>plugin</strong> voor <em>[Composer]</em> is: dit component genereert het bestand <strong><em>[vendor/autoload_runtime.php]</em></strong> dat wordt ingelezen door <strong><em>[public/index.php]</em></strong>. <em>[Composer]</em> vraagt toestemming om een plugin uit te voeren; het bestand <strong><em>[composer.json]</em></strong> van de applicatie verleent die (sectie <strong><em>[allow-plugins]</em></strong>). Onder <em>[Linux]</em> weigert <em>[Composer]</em> plugins uit te voeren wanneer het wordt gestart door het account <strong><em>[root]</em></strong>, tenzij de omgevingsvariabele <strong><em>[COMPOSER_ALLOW_SUPERUSER]</em></strong> is ingesteld op <strong><em>[1]</em></strong>: zonder deze variabele ontbreekt het bestand <strong><em>[autoload_runtime.php]</em></strong> (zie „Veelvoorkomende problemen” in de casus). Werk bij voorkeur niet onder het account <strong><em>[root]</em></strong>.</p>
+<h2 id="133-visual-studio-code-installeren">13.3. <span style="color: #2e74b5">Visual Studio Code installeren</span></h2>
+<p><em>[Visual Studio Code]</em> wordt gedownload van <a href="https://code.visualstudio.com/"><u><span style="color: #0563c1">code.visualstudio.com</span></u></a>. Voeg drie extensies toe (menu View / Extensions):</p>
+<ul>
+<li><strong>PHP Intelephense</strong>: codeaanvulling, codenavigatie (ook door de code van <em>[Symfony]</em>, die zich in de map <strong><em>[vendor]</em></strong> bevindt) en foutmeldingen;</li>
+<li><strong>Twig Language 2</strong>: syntaxiskleuring en aanvulling voor <em>[Twig]</em>-views (bestanden <strong><em>[.html.twig]</em></strong>);</li>
+<li><strong>YAML</strong> (van <em>[Red Hat]</em>): syntaxiskleuring en validatie van configuratiebestanden (<strong><em>[config/packages/*.yaml]</em></strong>) en vertaalbestanden (<strong><em>[translations/*.yaml]</em></strong>).</li>
+</ul>
+<p>De extensie <strong>PHP Debug</strong> maakt het mogelijk de code stap voor stap uit te voeren met de debugger <em>[Xdebug]</em> (een extensie van <em>[PHP]</em>, die apart moet worden geïnstalleerd: <a href="https://xdebug.org/docs/install"><u><span style="color: #0563c1">xdebug.org</span></u></a>).</p>
+<p>Open de map <strong><em>[examples]</em></strong> of de map van de casus (menu File / Open Folder). Met de ingebouwde terminal (menu Terminal / New Terminal) kunt u applicaties starten en de commando’s <strong><em>[php bin/console ...]</em></strong> uitvoeren zonder de editor te verlaten.</p>
+<h2 id="134-mysql-installeren-met-laragon">13.4. <span style="color: #2e74b5">MySQL installeren met Laragon</span></h2>
+<p><em>[Laragon]</em> installeert een kant-en-klare <em>[MySQL]</em>-server onder <em>[Windows]</em>, samen met het beheerprogramma <em>[HeidiSQL]</em>. Na de installatie:</p>
+<ul>
+<li>met de knop „Start All” start u de <em>[MySQL]</em>-server op poort 3306;</li>
+<li>de gebruiker <strong><em>[root]</em></strong> heeft geen wachtwoord: dit zijn de waarden van de variabele <strong><em>[DATABASE_URL]</em></strong> in de bestanden <strong><em>[.env]</em></strong> van voorbeeld 28 en de casus (<strong><em>[mysql://root:@127.0.0.1:3306/...]</em></strong>);</li>
+<li>met de knop Database opent u <em>[HeidiSQL]</em>, waar u via het menu File / Run File SQL de scripts <strong><em>[dbpersons.sql]</em></strong> (voorbeeld 28) en <strong><em>[dbrdvmedecins2.sql]</em></strong> (casus) uitvoert.</li>
+</ul>
+<p>Onder <em>[Linux]</em> of <em>[macOS]</em> installeert u <em>[MySQL]</em> of <em>[MariaDB]</em> met de pakketbeheerder van het systeem en voert u de scripts uit met de opdrachtregelclient <strong><em>[mysql]</em></strong>. De driver <strong><em>[pdo_mysql]</em></strong> werkt met beide zonder enige configuratie. Onder <em>[Linux]</em> is het account <strong><em>[root]</em></strong> van <em>[MariaDB]</em> vaak alleen geconfigureerd voor aanmelding via het systeemaccount <strong><em>[root]</em></strong> (<strong><em>[sudo mysql]</em></strong>): er wordt dan een gebruiker voor de applicaties aangemaakt, die wordt opgegeven in de variabele <strong><em>[DATABASE_URL]</em></strong> in hun bestand <strong><em>[.env]</em></strong> (<strong><em>[mysql://course:course@127.0.0.1:3306/...]</em></strong>):</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-5-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1"></a>sudo mysql -e "CREATE USER 'course'@'localhost' IDENTIFIED BY 'course'; GRANT ALL ON *.* TO 'course'@'localhost';"
+</code></pre></div></td></tr></table></div>
+<p>Bij <em>[MariaDB]</em> geeft u in de variabele <strong><em>[DATABASE_URL]</em></strong> ook de versie op (bijvoorbeeld <strong><em>[serverVersion=10.11.2-MariaDB]</em></strong> in plaats van <strong><em>[serverVersion=8.0.32]</em></strong>): <em>[Doctrine]</em> past de SQL die het schrijft aan op de gebruikte database.</p>
+<h2 id="135-curl-installeren">13.5. <span style="color: #2e74b5">curl installeren</span></h2>
+<p><em>[curl]</em> wordt meegeleverd met <em>[Windows]</em> 10 en 11, <em>[macOS],</em> en de meeste <em>[Linux]</em>-distributies. In <em>[PowerShell]</em> moet u <strong><em>[curl.exe]</em></strong> typen, niet <strong><em>[curl]</em></strong>: in oudere versies van <em>[PowerShell]</em> is <strong><em>[curl]</em></strong> een alias voor een ander commando (<strong><em>[Invoke-WebRequest]</em></strong>) met andere opties. In de opdrachtprompt van <em>[Windows]</em> (<strong><em>[cmd]</em></strong>) worden de aanhalingstekens van een JSON-string geschreven als <strong><em>[\&quot;]</em></strong> (voorbeeld 11), en een URL die <strong><em>[&amp;]</em></strong> bevat, moet tussen dubbele aanhalingstekens staan.</p>
+<h2 id="136-de-tool-symfony">13.6. <span style="color: #2e74b5">De tool symfony</span></h2>
+<p><em>[Symfony]</em> levert een opdrachtregeltool, het programma <strong><em>[symfony]</em></strong> (<em>Symfony CLI</em>), dat niet nodig is om dit document te volgen maar waarnaar in de hele documentatie wordt verwezen. Het wordt geïnstalleerd volgens de instructies op de pagina <a href="https://symfony.com/download"><u><span style="color: #0563c1">symfony.com/download</span></u></a>: onder <em>[Windows]</em> met de pakketbeheerder <em>[Scoop]</em> (<strong><em>[scoop install symfony-cli]</em></strong>); onder <em>[macOS]</em> met <em>[Homebrew]</em> (<strong><em>[brew install symfony-cli/tap/symfony-cli]</em></strong>); onder <em>[Linux]</em> met de pakketbeheerder van het systeem. De handigste commando’s:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-6-1">1</a></span>
+<span class="normal"><a href="#__codelineno-6-2">2</a></span>
+<span class="normal"><a href="#__codelineno-6-3">3</a></span>
+<span class="normal"><a href="#__codelineno-6-4">4</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1"></a>symfony check:requirements      # is de configuratie van PHP geschikt voor Symfony?
+<a id="__codelineno-6-2" name="__codelineno-6-2"></a>symfony new my-project --webapp # een volledig nieuw project (zie inleiding)
+<a id="__codelineno-6-3" name="__codelineno-6-3"></a>symfony server:start            # een ontwikkelserver (http://127.0.0.1:8000)
+<a id="__codelineno-6-4" name="__codelineno-6-4"></a>symfony console debug:router    # gelijkwaardig aan php bin/console debug:router
+</code></pre></div></td></tr></table></div>
+<p>De ontwikkelserver ervan doet hetzelfde als <strong><em>[php -S localhost:8000 -t public]</em></strong>, met enkele voordelen: hij vindt de map <strong><em>[public]</em></strong> zelf, kan de site via HTTPS aanbieden (na <strong><em>[symfony server:ca:install]</em></strong>), kan op de achtergrond draaien (<strong><em>[symfony server:start -d]</em></strong>, daarna <strong><em>[symfony server:stop]</em></strong>) en kiest de <em>[PHP]</em>-versie van het project wanneer er meerdere versies zijn geïnstalleerd. De in <em>[PHP]</em> ingebouwde server, die in dit document wordt gebruikt, heeft als voordeel dat er geen installatie nodig is.</p>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner">
+
+      <div>
+        <a href="https://stahe.github.io" target="_blank">
+          https://stahe.github.io
+        </a>
+        <br>
+        Deze tutorial, geschreven door de AI <strong>Claude</strong> van Anthropic in opdracht van <strong>Serge Tahé</strong>, wordt aan het publiek ter beschikking gesteld onder de voorwaarden van de licentie
+        <em>Creative Commons Naamsvermelding – Niet-commercieel –
+        Gelijk delen 3.0 Unported</em>.
+
+      </div>
+
+    </div>
+  </div>
+
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.indexes", "navigation.expand", "toc.integrate", "navigation.top"], "search": "assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="javascripts/focus.js"></script>
+      
+    
+  </body>
+</html>
